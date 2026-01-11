@@ -1,0 +1,82 @@
+<class name="DI" inherits="" version="4.0">
+	<brief_description></brief_description>
+	<description></description>
+	<tutorials></tutorials>
+	<methods>
+		<method name="get_container">
+			<return type=""></return>
+			<description>todo&#xA;According to the scene switch, inject the sub-container,&#xA;exit the scene when the gc sub-scene container</description>
+		</method>
+	</methods>
+	<members></members>
+	<signals></signals>
+	<constants></constants>
+</class>
+<class name="VoidLogin" inherits="" version="4.0">
+	<brief_description></brief_description>
+	<description></description>
+	<tutorials></tutorials>
+	<methods>
+		<method name="get_user">
+			<return type=""></return>
+			<description>check login</description>
+		</method>
+		<method name="login">
+			<return type=""></return>
+			<description>login</description>
+		</method>
+		<method name="notification">
+			<return type=""></return>
+			<description></description>
+		</method>
+		<method name="ready">
+			<return type=""></return>
+			<description></description>
+		</method>
+	</methods>
+	<members>
+		<member name="di" type="" setter="" getter=""></member>
+		<member name="timer" type="" setter="" getter=""></member>
+		<member name="container" type="" setter="" getter=""></member>
+	</members>
+	<signals></signals>
+	<constants></constants>
+</class>
+<class name="VoidLoad" inherits="" version="4.0">
+	<brief_description></brief_description>
+	<description></description>
+	<tutorials></tutorials>
+	<methods>
+		<method name="notification">
+			<return type=""></return>
+			<description></description>
+		</method>
+	</methods>
+	<members>
+		<member name="sprite" type="" setter="" getter=""></member>
+	</members>
+	<signals></signals>
+	<constants></constants>
+</class>
+<class name="VoidLoadSprite" inherits="" version="4.0">
+	<brief_description></brief_description>
+	<description></description>
+	<tutorials></tutorials>
+	<methods>
+		<method name="draw">
+			<return type=""></return>
+			<description></description>
+		</method>
+		<method name="process">
+			<return type=""></return>
+			<description></description>
+		</method>
+		<method name="ready">
+			<return type=""></return>
+			<description></description>
+		</method>
+	</methods>
+	<members></members>
+	<signals></signals>
+	<constants></constants>
+</class>

@@ -1,0 +1,2 @@
+grpc_client:
+   addr: localhost:50051
